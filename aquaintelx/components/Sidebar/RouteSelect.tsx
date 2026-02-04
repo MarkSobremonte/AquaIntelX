@@ -4,16 +4,14 @@ import {
   FiPhone,
   FiActivity,
   FiInfo,
-  FiMail,
   FiClock,
 } from "react-icons/fi";
 
 export const RouteSelect = () => {
   return (
     <div className="space-y-1">
-      <Route Icon={FiActivity} selected={true} title="Dashboard" />
+      <Route Icon={FiActivity} selected={true} title="Analytics" />
       <Route Icon={FiClock} selected={false} title="History" />
-      <Route Icon={FiMail} selected={false} title="Email" />
       <Route Icon={FiInfo} selected={false} title="About" />
       <Route Icon={FiPhone} selected={false} title="Contact" />
     </div>

@@ -23,6 +23,12 @@ export default function StatCards() {
         pillText=""
         trend="up"
       />
+            <Card
+        title="PH Level"
+        value=""
+        pillText=""
+        trend="up"
+      />
     </>
   )
 }
